@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<asr version="1.0">
+
+    <algorithm>
+        <host>vop.baidu.com</host>
+        <port>443</port>
+        <connect-timeout>5000</connect-timeout>
+        <enable-ssl>1</enable-ssl>
+        <retry>-1</retry>
+        <retry-interval>5000</retry-interval>
+        <path>/realtime_asr</path>
+        <!-- 百度智能云只支持 16000 -->
+        <sample-rate>16000</sample-rate>
+        <!-- 每次收到多少 ms 的音频，就发送给百度智能云 -->
+        <max-audio-len>160</max-audio-len>
+        <no-input-timeout>5000</no-input-timeout>
+        <speech-complete-timeout>3000</speech-complete-timeout>
+        <dev-pid>15372</dev-pid>
+        <!-- 与百度智能云实时语音识别的 cuid 参数一致 -->
+        <cuid>my-mac-id</cuid>
+        <ignore-client-header>0</ignore-client-header>
+        <allow-intermediate>0</allow-intermediate>
+    </algorithm>
+
+    <auth>
+        <!-- 百度智能云 appid 和 appkey -->
+        <appid>xxxxxx</appid>
+        <appkey>xxxxxxxxxxxxx</appkey>
+    </auth>
+
+    <callback>
+        <!-- 回调服务地址 -->
+        <host>127.0.0.1</host>
+        <port>9090</port>
+        <path>/callback</path>
+        <enable-ssl>0</enable-ssl>
+        <timeout>5000</timeout>
+    </callback>
+
+</asr>

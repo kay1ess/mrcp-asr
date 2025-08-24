@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<result>
+    <interpretation grammar="hello.gram" confidence="100">
+        <instance>
+            <speech-to-text confidence="100">[[{{req_id}}]]{{result}}</speech-to-text>
+        </instance>
+        <input mode="speech" timestamp-start="{{start_time}}" timestamp-end="{{end_time}}">{{result}}</input>
+    </interpretation>
+</result>
